@@ -1,0 +1,39 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+
+const projectRoot = path.resolve(__dirname, '..');
+const envPath = path.join(projectRoot, '.env');
+
+// Small .env reader keeps the setup dependency-free. Existing process variables win.
+if (fs.existsSync(envPath)) {
+  const contents = fs.readFileSync(envPath, 'utf8');
+  for (const rawLine of contents.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('#')) continue;
+    const separator = line.indexOf('=');
+    if (separator < 1) continue;
+    const key = line.slice(0, separator).trim();
+    let value = line.slice(separator + 1).trim();
+    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
+      value = value.slice(1, -1);
+    }
+    if (process.env[key] === undefined) process.env[key] = value;
+  }
+}
+
+const configuredDbFile = process.env.DB_FILE || path.join('app', 'data', 'findit.sqlite');
+const dbFile = path.isAbsolute(configuredDbFile)
+  ? configuredDbFile
+  : path.resolve(projectRoot, configuredDbFile);
+
+module.exports = {
+  projectRoot,
+  port: Number.parseInt(process.env.PORT || '3000', 10),
+  nodeEnv: process.env.NODE_ENV || 'development',
+  sessionSecret: process.env.SESSION_SECRET || '',
+  adminUsername: process.env.ADMIN_USERNAME || '',
+  adminPassword: process.env.ADMIN_PASSWORD || '',
+  dbFile
+};

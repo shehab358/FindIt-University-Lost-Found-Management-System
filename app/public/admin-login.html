@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Authorized FindIt administrator sign in.">
+  <title>Administrator sign in — FindIt</title><link rel="icon" href="/assets/findit-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/api.js" defer></script><script src="/js/common.js" defer></script><script src="/js/admin-login.js" defer></script>
+</head>
+<body class="auth-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="FindIt home"><img src="/assets/findit-mark.svg" alt="" width="40" height="40"><span>Find<span class="brand-accent">It</span><small>UNIVERSITY LOST &amp; FOUND</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/browse.html">Browse items</a><a href="/report.html">Report an item</a><a class="active nav-admin" aria-current="page" href="/admin-login.html">Admin</a></nav></div></header>
+  <main id="main" class="auth-main"><div class="auth-shell"><div class="auth-intro"><span class="eyebrow">RESTRICTED AREA</span><h1>Administrator<br><span>sign in.</span></h1><p>Sign in to review reports and manage their status. This area is only for authorized administrators.</p><a class="back-link" href="/">← Return to FindIt</a></div><section class="auth-card"><div class="auth-lock" aria-hidden="true">⌑</div><h2>Welcome back</h2><p>Enter your administrator credentials to continue.</p><div id="login-error" class="notice notice-error" role="alert" hidden></div><form id="login-form"><div class="field"><label for="username">Username</label><input id="username" name="username" autocomplete="username" required maxlength="80"></div><div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></div><button class="button button-primary button-full" type="submit" id="login-button">Sign in <span aria-hidden="true">→</span></button></form><div class="auth-footnote"><span aria-hidden="true">◈</span> Protected administrator session</div></section></div></main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="/">Find<span>It</span></a><p>A simple campus service for lost and found belongings.</p><span>MSA University · Fall 2026</span></div></footer><div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

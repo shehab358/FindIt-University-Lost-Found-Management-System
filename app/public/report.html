@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Submit a lost or found item report to the FindIt campus service.">
+  <title>Report an item — FindIt</title><link rel="icon" href="/assets/findit-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/api.js" defer></script><script src="/js/common.js" defer></script><script src="/js/report.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="FindIt home"><img src="/assets/findit-mark.svg" alt="" width="40" height="40"><span>Find<span class="brand-accent">It</span><small>UNIVERSITY LOST &amp; FOUND</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/browse.html">Browse items</a><a class="active" aria-current="page" href="/report.html">Report an item</a><a class="nav-admin" href="/admin-login.html">Admin</a></nav></div></header>
+  <main id="main" class="page-main">
+    <section class="page-hero"><div class="container"><span class="eyebrow">HELP THE COMMUNITY</span><h1>Report an item</h1><p>Share a few details so the right person can recognize the item.</p></div></section>
+    <section class="container form-layout content-section">
+      <div class="form-card">
+        <div class="form-card-heading"><span class="eyebrow">ITEM REPORT</span><h2>Tell us about it</h2><p>Fields marked with <span class="required-mark">*</span> are required.</p></div>
+        <div id="form-success" class="notice notice-success" role="status" hidden></div>
+        <div id="form-error" class="notice notice-error" role="alert" hidden></div>
+        <form id="report-form" novalidate>
+          <div class="form-grid">
+            <div class="field field-full"><label for="itemName">Item name <span class="required-mark">*</span></label><input id="itemName" name="itemName" required minlength="2" maxlength="80" placeholder="e.g. Black wireless headphones"><small class="field-error" id="error-itemName"></small></div>
+            <div class="field"><label for="type">Report type <span class="required-mark">*</span></label><select id="type" name="type" required><option value="">Choose one</option><option value="Lost">I lost this item</option><option value="Found">I found this item</option></select><small class="field-error" id="error-type"></small></div>
+            <div class="field"><label for="category">Category <span class="required-mark">*</span></label><select id="category" name="category" required><option value="">Choose a category</option><option>Electronics</option><option>Personal Items</option><option>Documents</option><option>Books</option><option>Clothing</option><option>Accessories</option><option>Other</option></select><small class="field-error" id="error-category"></small></div>
+            <div class="field field-full"><label for="description">Description <span class="required-mark">*</span></label><textarea id="description" name="description" rows="4" minlength="10" maxlength="1000" required placeholder="Describe the item and any details that may help identify it."></textarea><small class="field-hint">10–1000 characters. Avoid sharing sensitive personal details.</small><small class="field-error" id="error-description"></small></div>
+            <div class="field"><label for="location">Location <span class="required-mark">*</span></label><input id="location" name="location" required minlength="2" maxlength="120" placeholder="Where was it lost or found?"><small class="field-error" id="error-location"></small></div>
+            <div class="field"><label for="itemDate">Lost / found date <span class="required-mark">*</span></label><input id="itemDate" name="itemDate" type="date" required><small class="field-error" id="error-itemDate"></small></div>
+            <div class="field field-full"><label for="contactInfo">Contact information <span class="required-mark">*</span></label><input id="contactInfo" name="contactInfo" required minlength="3" maxlength="160" placeholder="University email or another suitable contact"><small class="field-hint">Contact details are visible to authorized administrators, not in public listings.</small><small class="field-error" id="error-contactInfo"></small></div>
+          </div>
+          <div class="form-footer"><p><span class="required-mark">*</span> Required information</p><button class="button button-primary" type="submit" id="submit-report">Submit report <span aria-hidden="true">→</span></button></div>
+        </form>
+      </div>
+      <aside class="form-aside"><div class="aside-icon" aria-hidden="true">✦</div><h3>A helpful report makes a difference.</h3><p>Clear item details and an accurate location make it easier for the community to recognize a report.</p><ul><li>Use a specific item name.</li><li>Describe identifying features.</li><li>Choose the closest campus location.</li><li>Provide contact details you can access.</li></ul><div class="privacy-note"><strong>Your privacy matters</strong><span>Public pages do not display your full contact information. Administrators can access it to review reports.</span></div></aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="/">Find<span>It</span></a><p>A simple campus service for lost and found belongings.</p><span>MSA University · Fall 2026</span></div></footer><div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

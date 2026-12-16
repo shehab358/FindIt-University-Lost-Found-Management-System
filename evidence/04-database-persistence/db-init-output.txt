@@ -1,0 +1,5 @@
+Database ready at /mnt/data/FindIt/app/data/findit.sqlite
+Inserted 8 sample reports.
+Administrator account will be created on first server start after valid credentials are configured in .env.
+(node:2410) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

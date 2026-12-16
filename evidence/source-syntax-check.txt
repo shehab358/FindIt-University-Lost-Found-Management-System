@@ -1,0 +1,2 @@
+node --check passed for all JavaScript files under app/, scripts/, and tests/.
+package.json and Postman collection JSON files parsed successfully.

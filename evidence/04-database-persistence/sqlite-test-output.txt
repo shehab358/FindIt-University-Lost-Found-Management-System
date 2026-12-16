@@ -1,0 +1,46 @@
+
+> findit-university-lost-found@1.0.0 test:unit
+> node --experimental-sqlite --test tests/unit.test.js
+
+TAP version 13
+# (node:3481) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: FindIt validation rules accept valid records and reject invalid values
+ok 1 - FindIt validation rules accept valid records and reject invalid values
+  ---
+  duration_ms: 2.915443
+  type: 'test'
+  ...
+# Subtest: FindIt date, browse-filter, and status validators are strict
+ok 2 - FindIt date, browse-filter, and status validators are strict
+  ---
+  duration_ms: 0.990875
+  type: 'test'
+  ...
+# Subtest: Administrator passwords are salted, hashed, and verified without plaintext storage
+ok 3 - Administrator passwords are salted, hashed, and verified without plaintext storage
+  ---
+  duration_ms: 266.516971
+  type: 'test'
+  ...
+# Subtest: SQLite schema, seed data, and public field selection work
+ok 4 - SQLite schema, seed data, and public field selection work
+  ---
+  duration_ms: 3.708907
+  type: 'test'
+  ...
+# Subtest: SQLite report data survives closing and reopening the database file
+ok 5 - SQLite report data survives closing and reopening the database file
+  ---
+  duration_ms: 31.206125
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 419.846361

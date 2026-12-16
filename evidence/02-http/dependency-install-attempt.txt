@@ -1,0 +1,11 @@
+Dependency resolution was checked with:
+
+    npm view express version --fetch-retries=0 --fetch-timeout=30000
+
+npm could not reach the configured registry in the build environment:
+
+    code: EAI_AGAIN
+    request: https://registry.npmjs.org/express
+    reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+
+The exact npm debug log was generated on 16 December 2026. The Express API test attempt is retained in `api-test-attempt-output.txt`; it stops at `Cannot find module 'express'` because installation was not possible here.

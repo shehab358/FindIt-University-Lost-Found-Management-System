@@ -1,0 +1,10 @@
+admin-login.html: PASS
+admin.html: PASS
+browse.html: PASS
+index.html: PASS
+item.html: PASS
+report.html: PASS
+CSS responsive/accessibility rule 980px: PASS
+CSS responsive/accessibility rule 700px: PASS
+CSS responsive/accessibility rule 390px: PASS
+CSS responsive/accessibility rule prefers-reduced-motion: PASS

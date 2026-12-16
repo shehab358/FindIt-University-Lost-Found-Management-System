@@ -1,0 +1,22 @@
+{
+  "name": "findit-university-lost-found",
+  "version": "1.0.0",
+  "private": true,
+  "description": "University Lost & Found Management System for CSE5531 / CSE362c",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node --experimental-sqlite app/server.js",
+    "dev": "node --watch --experimental-sqlite app/server.js",
+    "db:init": "node --experimental-sqlite scripts/init-db.js",
+    "test": "node --experimental-sqlite --test tests/*.test.js",
+    "test:unit": "node --experimental-sqlite --test tests/unit.test.js",
+    "test:api": "node --experimental-sqlite --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
